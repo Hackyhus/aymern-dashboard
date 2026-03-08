@@ -215,7 +215,7 @@ export default function ExperiencePage() {
                   
                   <form onSubmit={handleNext}>
                     {step === 1 && (
-                      <div className="reveal-up">
+                      <div className="animate-fade-up">
                         <label className="font-mono" style={{ color: 'var(--cyan)', display: 'block', marginBottom: '24px' }}>INITIALIZING PROTOCOL...</label>
                         <h2 style={{ fontSize: '40px', marginBottom: '40px', letterSpacing: '-1px' }}>What is the name of your business?</h2>
                         <input 
@@ -230,7 +230,7 @@ export default function ExperiencePage() {
                     )}
                     
                     {step === 2 && (
-                      <div className="reveal-up">
+                      <div className="animate-fade-up">
                         <label className="font-mono" style={{ color: 'var(--cyan)', display: 'block', marginBottom: '24px' }}>SYSTEM ANALYSIS...</label>
                         <h2 style={{ fontSize: '40px', marginBottom: '40px', letterSpacing: '-1px', lineHeight: '1.2' }}>Where are you losing the most time?</h2>
                         <input 
@@ -245,7 +245,7 @@ export default function ExperiencePage() {
                     )}
 
                     {step === 3 && (
-                      <div className="reveal-up">
+                      <div className="animate-fade-up">
                         <label className="font-mono" style={{ color: 'var(--cyan)', display: 'block', marginBottom: '24px' }}>FINAL CLEARANCE...</label>
                         <h2 style={{ fontSize: '40px', marginBottom: '40px', letterSpacing: '-1px' }}>Let's build your AI Engine.</h2>
                         <p style={{ color: 'var(--text-muted)', marginBottom: '40px', fontSize: '18px' }}>
@@ -265,7 +265,7 @@ export default function ExperiencePage() {
                   </form>
                 </>
               ) : (
-                <div className="reveal-up" style={{ textAlign: 'center', padding: '40px 0' }}>
+                <div className="animate-fade-up" style={{ textAlign: 'center', padding: '40px 0' }}>
                   <div style={{ width: '80px', height: '80px', borderRadius: '50%', background: 'rgba(102, 252, 241, 0.1)', border: '2px solid var(--cyan)', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 32px', color: 'var(--cyan)' }}>
                     <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
                   </div>
